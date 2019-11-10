@@ -1,0 +1,3 @@
+Welcome to the e-paper7in5 wiki!
+
+I'm not saying any of what I've done is the best way of doing things. I'm more of a C# enterprise level dev, not a scrappy Python dev, but it all works ish...
